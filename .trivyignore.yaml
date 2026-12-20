@@ -1,0 +1,97 @@
+# Accepted HIGH/CRITICAL trivy findings. New findings fail the SAST job.
+# Remove an entry once it is fixed. Every entry needs a statement.
+vulnerabilities:
+  - id: CVE-2026-140004
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-140000
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-140001
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-140002
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-140003
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-140005
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-144302
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-144303
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-76844
+    paths:
+      - package-lock.json
+    statement: >-
+      Build and dev-server toolchain of react-scripts 5 (webpack-dev-server, sockjs). Runs only on a developer machine with `npm start`; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2021-3803
+    paths:
+      - package-lock.json
+    statement: >-
+      Build toolchain of react-scripts 5 (svgo 1, nth-check 1, postcss 7, serialize-javascript in the minimizer and workbox plugins). Processes only this repository's own sources at build time; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-73650
+    paths:
+      - package-lock.json
+    statement: >-
+      Build toolchain of react-scripts 5 (svgo 1, nth-check 1, postcss 7, serialize-javascript in the minimizer and workbox plugins). Processes only this repository's own sources at build time; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-84370
+    paths:
+      - package-lock.json
+    statement: >-
+      Build toolchain of react-scripts 5 (svgo 1, nth-check 1, postcss 7, serialize-javascript in the minimizer and workbox plugins). Processes only this repository's own sources at build time; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-45623
+    paths:
+      - package-lock.json
+    statement: >-
+      Build toolchain of react-scripts 5 (svgo 1, nth-check 1, postcss 7, serialize-javascript in the minimizer and workbox plugins). Processes only this repository's own sources at build time; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-73646
+    paths:
+      - package-lock.json
+    statement: >-
+      Build toolchain of react-scripts 5 (svgo 1, nth-check 1, postcss 7, serialize-javascript in the minimizer and workbox plugins). Processes only this repository's own sources at build time; not part of the built app. Fix needs replacing react-scripts.
+  - id: GHSA-5c6j-r48x-rmvq
+    paths:
+      - package-lock.json
+    statement: >-
+      Build toolchain of react-scripts 5 (svgo 1, nth-check 1, postcss 7, serialize-javascript in the minimizer and workbox plugins). Processes only this repository's own sources at build time; not part of the built app. Fix needs replacing react-scripts.
+  - id: CVE-2026-102990
+    paths:
+      - package-lock.json
+    statement: >-
+      basic-ftp comes in through pubnub -> proxy-agent -> get-uri, a Node.js-only proxy path that the browser bundle does not use. Fix needs a pubnub major upgrade.
+  - id: CVE-2026-139998
+    paths:
+      - package-lock.json
+    statement: >-
+      react-router 6.30.6 is the latest 6.x; the fix is only in 7.18.3/8.3.1, a major upgrade of the app's routing. Routes are fixed in the app, not user-defined.
+
+secrets:
+  - id: private-key
+    paths:
+      - key.pem
+      - keytmp.pem
+    statement: >-
+      Self-signed localhost certificate key for the HTTPS dev server (`npm start`),
+      expired in 2023 and not used by any deployment.
